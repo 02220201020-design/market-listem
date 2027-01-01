@@ -11,9 +11,11 @@
   const share = el("button", "primary-button"), paste = el("button", "ghost-button");
   share.type = paste.type = "button";
   share.id = "shareButton"; paste.id = "pasteButton";
+  share.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>';
+  share.style.cssText = "display:flex;align-items:center;justify-content:center;width:52px;height:52px;min-height:52px;padding:0;border-radius:50%;margin:12px auto";
   document.querySelector("#resetButton").before(share, paste);
   const label = () => {
-    share.textContent = L("WhatsApp ile paylaş", "Share via WhatsApp");
+    share.ariaLabel = share.title = L("WhatsApp ile paylaş", "Share via WhatsApp");
     paste.textContent = L("Gelen bağlantıyı yapıştır", "Paste a shared link");
   };
   document.addEventListener("click", () => setTimeout(label));
