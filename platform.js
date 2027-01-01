@@ -2,10 +2,10 @@
 (function () {
   const abs = (p) => new URL(p, document.baseURI).href;
   window.TESS_OVERRIDE = {
-    script: abs("vendor/tesseract.min.js"),
-    worker: abs("vendor/worker.min.js"),
-    core: abs("vendor/core"),
-    lang: () => abs("vendor/lang"),
+    script: abs("tesseract.min.js"),
+    worker: abs("worker.min.js"),
+    core: abs(".").replace(/\/$/, ""),
+    lang: () => abs(".").replace(/\/$/, ""),
   };
 
   const cap = window.Capacitor;

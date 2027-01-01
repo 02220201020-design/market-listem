@@ -1,7 +1,7 @@
 /* Listeyi baglantiyla paylasma (WhatsApp) ve gelen listeyi ekleme.
    Veri adresin # kismindadir; bu kisim sunucuya gonderilmez. */
 (function () {
-  const BASE = "https://yildiray40.github.io/eksik-sepet/";
+  const BASE = "https://02220201020-design.github.io/market-listem/";
   const native = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
   const L = (tr, en) => (state.lang === "en" ? en : tr);
   const enc = (o) => btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
