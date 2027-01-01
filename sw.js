@@ -1,5 +1,5 @@
 // Tum yollar goreli: GitHub Pages /eksik-sepet/ altinda da calisir.
-const CACHE = "eksik-sepet-duz1";
+const CACHE = "eksik-sepet-duz2";
 const OCR = "eksik-sepet-ocr-5.1.1";
 const SHELL = ["./", "app.js", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "index.html", "manifest.webmanifest", "maskable-512.png", "platform.js", "privacy.html", "pwa.js", "share.js", "styles.css"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
